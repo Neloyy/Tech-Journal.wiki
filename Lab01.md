@@ -17,3 +17,10 @@ prelab and lab 01 Images
 
 ![{108B4C3E-BC5F-4766-A40A-7515173AEA29}](https://github.com/user-attachments/assets/765c9878-ab71-41c0-a86c-aa5deb2f4d21)
 
+![{01873AE0-697C-40D4-A7E3-F94C69186D53}](https://github.com/user-attachments/assets/9e3cae6d-2d94-43de-be00-baaf87dae89e)
+* 12 hops, there are 4 routers newy32aoa.net, newy2.net, core1.alba.net. and in-f4.1e100.net
+
+![{CFB0BA05-92C1-4148-8FC4-499B52C4CD9A}](https://github.com/user-attachments/assets/2f2b80c5-8d58-49f3-ab43-ebe18956dc74)
+* 3 Ip addresses
+![{42540D03-9CA4-4355-9203-AB84434890D0}](https://github.com/user-attachments/assets/3641048b-2e48-4598-893f-98aeb73cabef)
+* 3 Ip adresses 
