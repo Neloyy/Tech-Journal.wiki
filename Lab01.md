@@ -7,3 +7,4 @@ prelab and lab 01 Images
 * IPv4 Address = 10.0.17.8
 * Subnet Mask = 255.255.255.0
 * Default Gateway = 10.0.17.2
+![{F99CFFE5-949C-44D5-ACB2-875C46B3E19B}](https://github.com/user-attachments/assets/39dfc4b6-bfb1-43aa-b50b-98785360a5eb)
