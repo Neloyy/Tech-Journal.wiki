@@ -11,6 +11,7 @@ Screenshot showing various powershell commands including the Ip configuration.
 D3:
 
 Showing wks01 machine accessing the internet.
+
 D4:
 
 Shows the trace path of the machine pining champlain.edu
