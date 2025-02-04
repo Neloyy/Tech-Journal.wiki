@@ -10,4 +10,7 @@ Two new users added.
 
 ## Deliverable 3:
 
-I completed everything for the lab all I had left to do was log in on the windows machine and run the powershell commands.
+![{1729082B-E75A-4DA5-B39E-7AA9AC5180C5}](https://github.com/user-attachments/assets/85fd524d-efa0-444a-969b-16859fe2f51c)
+Not sure why the DN lookup isnt working but everything else does.
+
+
