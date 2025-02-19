@@ -10,6 +10,6 @@ ping from wsk to dhcp
 
 SSH into dhcp
 
-![image](https://github.com/user-attachments/assets/9fc98998-e97c-4e5a-b2c6-734269a7be97)
+![image](https://github.com/user-attachments/assets/81fcf6e3-ec22-42b8-acde-aecd8f3d4138)
 
 Showing first 10 commands(idk what some of those are)
