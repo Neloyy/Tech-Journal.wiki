@@ -1,3 +1,4 @@
+In this assignment we went over subnet addressing.
 
 1. 11000000.10101000.00000001.01111011
 
