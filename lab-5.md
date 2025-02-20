@@ -11,3 +11,7 @@ Showing the group policy on this computer
 ![image](https://github.com/user-attachments/assets/7cdaac32-3108-479c-92f4-286fe0cae5cf)
 
 policies applied to computer
+
+![image](https://github.com/user-attachments/assets/0df2fa98-ab8e-4692-8e3b-5f3368a10ee1)
+
+No other users tab
