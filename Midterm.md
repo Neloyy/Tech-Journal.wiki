@@ -26,3 +26,11 @@ Named admin running command
 
 Users and Admins displayed
 
+Deliverable 5:
+
+![image](https://github.com/user-attachments/assets/fc4b8b33-1242-4703-bb84-c63929aa7157)
+
+![image](https://github.com/user-attachments/assets/dbde0744-3e0b-46e4-b6bd-fa624d3c1fe8)
+
+
+The messages log is still missing for me but I found another way to find the logs. NSlookup and named user and show above as well.
