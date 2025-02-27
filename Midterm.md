@@ -37,7 +37,8 @@ The messages log is still missing for me but I found another way to find the log
 
 Deliverable 6:
 
-![image](https://github.com/user-attachments/assets/76bdfece-89e7-460f-a8ac-d29899e9bb2c)
+![image](https://github.com/user-attachments/assets/32120c9d-543f-42f8-aa9f-feb25792e71d)
+
 
 When doing ipconfig /all it refuses to show the new IP for the dhcp.
 
