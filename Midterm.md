@@ -34,3 +34,16 @@ Deliverable 5:
 
 
 The messages log is still missing for me but I found another way to find the logs. NSlookup and named user and show above as well.
+
+Deliverable 6:
+
+![image](https://github.com/user-attachments/assets/76bdfece-89e7-460f-a8ac-d29899e9bb2c)
+
+When doing ipconfig /all it refuses to show the new IP for the dhcp.
+
+Deliverable 7:
+
+![image](https://github.com/user-attachments/assets/e283f2b5-0598-427f-85f5-dd79ebe798ea)
+
+New NSlookup
+
