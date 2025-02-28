@@ -37,12 +37,10 @@ The messages log is still missing for me but I found another way to find the log
 
 Deliverable 6:
 
-![image](https://github.com/user-attachments/assets/32120c9d-543f-42f8-aa9f-feb25792e71d)
-
-![image](https://github.com/user-attachments/assets/efad8c0b-c748-4f95-afdc-4c35d4511a38)
+![image](https://github.com/user-attachments/assets/4f12b482-072c-4da0-a1b0-f0547b40700f)
 
 
-When doing ipconfig /all it refuses to show the new IP for the dhcp.
+ipconfig /all showing new IP for
 
 Deliverable 7:
 
