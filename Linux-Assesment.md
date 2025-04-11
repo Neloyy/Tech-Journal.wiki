@@ -16,3 +16,11 @@ Deliverable 3:
 ![image](https://github.com/user-attachments/assets/a1786cb3-3ae8-4e43-9c47-08f969906036)
 
 System successfully added to AD
+
+Deliverable 4:
+
+https://wordpress.com 
+
+![image](https://github.com/user-attachments/assets/b4bbe037-5103-4595-8f1c-f2805a01f7c7)
+
+Wordpress page all set up!
