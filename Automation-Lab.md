@@ -2,6 +2,7 @@ Deliverable 1:
 
 ![image](https://github.com/user-attachments/assets/22aba4be-e95e-4a1c-83ba-1493c025b701)
 
+all clones setup
 
 Deliverable 2:
 
