@@ -1,14 +1,22 @@
-In your capture, what are the destination IP addresses, ports and protocols for DNS traffic?
 
+![image](https://github.com/user-attachments/assets/da5c8ae0-71e0-4b4d-87d9-39dfd6c67c22)
+
+
+In your capture, what are the destination IP addresses, ports and protocols for DNS traffic?
+IP 10.0.5.6 for DNS, Dst Port: 50816, UDP protocol is used
+if you want to include the replies then 10.0.5.150 is the wks along with port 53
 
 Perform some basic research.  Does DNS ever use a protocol different than the one found in Deliverable 1?  If so, why?
-
+Yes it can also use TPC protocols, it uses TPC when the packet size is too large for UPD or it wants to send it more reliably rather than using the faster UPD.
 
 Figure out how to create a display filter showing only DNS traffic, provide a screenshot that shows at least six DNS packets.
+
+![image](https://github.com/user-attachments/assets/275dd66d-3b82-4172-84ef-88eb6393b228)
 
 
 For use case 1, what are the authoritative name servers for the .edu top level domain?
 
+a.edu-servers.net.
 
 For use case 1, Provide a screenshot that shows the reply code from your .edu lookup (note this will be part of the flags field)
 
