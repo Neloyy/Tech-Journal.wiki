@@ -45,3 +45,9 @@ Deliverable 7:
 ![image](https://github.com/user-attachments/assets/007a3321-2a4c-481d-bf9f-cf3dafb1de45)
 
 Ansible commands
+
+Deliverable 8:
+
+![image](https://github.com/user-attachments/assets/56f5527f-8df4-48eb-be3e-8302a86112bc)
+
+Firewall updated to add port 8080
