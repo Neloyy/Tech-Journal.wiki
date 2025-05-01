@@ -20,11 +20,27 @@ a.edu-servers.net.
 
 For use case 1, Provide a screenshot that shows the reply code from your .edu lookup (note this will be part of the flags field)
 
+![image](https://github.com/user-attachments/assets/c43dad39-707f-4f2c-82ef-8f844ab8307c)
+
 
 For use case 2, provide a screenshot showing the Answer's section of the DNS response for the fw01-yourname query.
+
+![image](https://github.com/user-attachments/assets/70887a4b-7921-4b8c-80c3-5cb4b9e07b85)
 
 
 For use case 3, what server responds to the dns request for champlain.edu, & is it authoritative?
 
+It is not authoritative. 
 
 What are the different types of DNS Records?  Provide a brief description of each in your own words. There are dozens of DNS record types, so discuss the more common ones (< 10 of them) but more than (CNAME,A,PTR) discussed in class.
+
+A Record - Maps a domain name to an IPv4 address
+AAAA Record - Maps a domain name to an IPv6 address
+CNAME Record - Creates an alias from one domain name to another
+MX Record - Specifies mail servers responsible for accepting email for a domain
+TXT Record - Stores text information associated with a domain
+NS Record - Delegates a DNS zone to use the given authoritative name servers
+SOA Record - Start of Authority record
+SRV Record - Specifies location of services
+PTR Record - Reverse of an A record,
+
