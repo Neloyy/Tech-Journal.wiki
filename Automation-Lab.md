@@ -21,3 +21,15 @@ Deliverable 4:
 ![image](https://github.com/user-attachments/assets/f773b437-7835-4fd9-8c77-8188f4e735d0)
 
 Elevation to root with no password
+
+Deliverable 5:
+
+![image](https://github.com/user-attachments/assets/73ec7c97-be80-4921-ae0b-c96ccd84d905)
+
+![image](https://github.com/user-attachments/assets/a90edb7e-dbcb-470f-935e-01b7dc4d8895)
+
+![image](https://github.com/user-attachments/assets/c7a6f37e-e33f-4ad7-a2d4-0c4df993972e)
+
+![image](https://github.com/user-attachments/assets/497404d8-0359-487e-9686-52f1d2167ce5)
+
+Success output for all commands 
