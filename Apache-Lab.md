@@ -26,6 +26,11 @@ Deliverable 5:
 
 PHP file running
 
+Deliverable 6:
+
+![image](https://github.com/user-attachments/assets/34564673-c356-4de1-aff0-856eb5feaaf5)
+
+ssh to blog01 with admin account
 
 Deliverable 7:
 
