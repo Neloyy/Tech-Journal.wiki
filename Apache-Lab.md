@@ -16,3 +16,15 @@ Deliverable 3:
 
 wks01 accessing blog01 via name.
 
+Deliverable 4:
+
+![image](https://github.com/user-attachments/assets/b93c6d56-00cd-435e-bbaf-d6793c400f2c)
+
+Deliverable 5:
+
+![image](https://github.com/user-attachments/assets/5e5f5c06-afc4-4097-9bd8-8241768d1bcf)
+
+PHP file running
+
+
+
