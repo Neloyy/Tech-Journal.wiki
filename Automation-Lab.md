@@ -40,3 +40,8 @@ Deliverable 6:
 
 Ping and pongs
 
+Deliverable 7:
+
+![image](https://github.com/user-attachments/assets/007a3321-2a4c-481d-bf9f-cf3dafb1de45)
+
+Ansible commands
