@@ -27,4 +27,10 @@ Deliverable 5:
 PHP file running
 
 
+Deliverable 7:
+
+![image](https://github.com/user-attachments/assets/848fcd70-e6fb-4cfa-aa10-4e6cbba7db78)
+
+Blog01 on AD
+
 
