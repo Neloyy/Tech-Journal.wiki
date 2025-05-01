@@ -33,3 +33,10 @@ Deliverable 5:
 ![image](https://github.com/user-attachments/assets/497404d8-0359-487e-9686-52f1d2167ce5)
 
 Success output for all commands 
+
+Deliverable 6:
+
+![image](https://github.com/user-attachments/assets/366dd818-92f1-4d62-a7cd-2eefe2fc387b)
+
+Ping and pongs
+
