@@ -1,4 +1,4 @@
-<button onclick="history.back()">Go Back</button>
+[[Link Text|WikiPage]]
 
 Default gateway: 192.168.1.250
 
