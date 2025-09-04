@@ -1,3 +1,5 @@
+<button onclick="history.back()">Go Back</button>
+
 Default gateway: 192.168.1.250
 
 Ping request:
