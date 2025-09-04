@@ -1,4 +1,4 @@
-[[Link Text|WikiPage]]
+[[Link Text|NET-215]]
 
 Default gateway: 192.168.1.250
 
