@@ -1,0 +1,6 @@
+- Privacy and Proper documentation
+- Do not exceed authorized scope
+- Snapshot VMs
+- Do not harm targets
+- Clean up targets
+- Do not overshare
