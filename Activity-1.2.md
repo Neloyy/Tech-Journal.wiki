@@ -9,47 +9,47 @@ Insomnia Cookies - https://insomniacookies.com/ https://www.dancingdeer.com/
 theHarvester -d insomniacookies.com -b all > file.txt
 
 2. List of all websites identified in recon:
-* 1. api.stage.insomniacookies.com
-* 1. *.insomniacookies.com
-* 1. *.stage.insomniacookies.com
-* 1. 2Fapi.insomniacookies.com
-* 1. API count exceeded - Increase Quota with Membership152838-www1.insomniacookies.com:67.192.130.170
-* 1. admin.insomniacookies.com
-* 1. api-careers.stage.insomniacookies.com
-* 1. api-careerss.stage.insomniacookies.com
-* 1. api-latest.stage.insomniacookies.com
-* 1. api-latestc.stage.insomniacookies.com
-* 1. api.insomniacookies.com
-* 1. apic.stage.insomniacookies.com
-* 1. app-test.insomniacookies.com
-* 1. app-testu.insomniacookies.com
-* 1. app.insomniacookies.com
-* 1. assets.insomniacookies.com
-* 1. aws.vpn.insomniacookies.com
-* 1. aws9.vpn.insomniacookies.com
-* 1. careers-1.stage.insomniacookies.com
-* 1. careers-1s.stage.insomniacookies.com
-* 1. careers.insomniacookies.com
-* 1. careersm.insomniacookies.com
-* 1. careersq.insomniacookies.com
-* 1. cdn1.insomniacookies.com
-* 1. cdn1b.insomniacookies.com
-* 1. corporategifts.insomniacookies.com
-* 1. crons.insomniacookies.com
-* 1. dev.insomniacookies.com
-* 1. geo.insomniacookies.com
-* 1. incident*t.insomniacookies.com
-* 1. incident.insomniacookies.com
-* 1. mdm.insomniacookies.com
-* 1. qa&>l.insomniacookies.com
-* 1. qa.insomniacookies.com
-* 1. stage.insomniacookies.com
-* 1. stage2.insomniacookies.com
-* 1. static.insomniacookies.com
-* 1. static1.insomniacookies.com
-* 1. uk-api.insomniacookies.com
-* 1. v1.insomniacookies.com
-* 1. vpn.insomniacookies.com
-* 1. welcome.insomniacookies.com
-* 1. ws.insomniacookies.com
+* api.stage.insomniacookies.com
+* *.insomniacookies.com
+* *.stage.insomniacookies.com
+* 2Fapi.insomniacookies.com
+* API count exceeded - Increase Quota with Membership152838-www1.insomniacookies.com:67.192.130.170
+* admin.insomniacookies.com
+* api-careers.stage.insomniacookies.com
+* api-careerss.stage.insomniacookies.com
+* api-latest.stage.insomniacookies.com
+* api-latestc.stage.insomniacookies.com
+* api.insomniacookies.com
+* apic.stage.insomniacookies.com
+* app-test.insomniacookies.com
+* app-testu.insomniacookies.com
+* app.insomniacookies.com
+* assets.insomniacookies.com
+* aws.vpn.insomniacookies.com
+* aws9.vpn.insomniacookies.com
+* careers-1.stage.insomniacookies.com
+* careers-1s.stage.insomniacookies.com
+* careers.insomniacookies.com
+* careersm.insomniacookies.com
+* careersq.insomniacookies.com
+* cdn1.insomniacookies.com
+* cdn1b.insomniacookies.com
+* corporategifts.insomniacookies.com
+* crons.insomniacookies.com
+* dev.insomniacookies.com
+* geo.insomniacookies.com
+* incident*t.insomniacookies.com
+* incident.insomniacookies.com
+* mdm.insomniacookies.com
+* qa&>l.insomniacookies.com
+* qa.insomniacookies.com
+* stage.insomniacookies.com
+* stage2.insomniacookies.com
+* static.insomniacookies.com
+* static1.insomniacookies.com
+* uk-api.insomniacookies.com
+* v1.insomniacookies.com
+* vpn.insomniacookies.com
+* welcome.insomniacookies.com
+* ws.insomniacookies.com
 
