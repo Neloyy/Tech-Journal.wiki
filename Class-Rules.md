@@ -4,3 +4,6 @@
 - Do not harm targets
 - Clean up targets
 - Do not overshare
+- Coms
+- Documentation 
+- Don't use copyrighted tools
