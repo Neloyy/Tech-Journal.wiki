@@ -21,3 +21,10 @@ D4:
 D5:
 
 Well for starters I have noticed that the ICMP id is different and changing with each of the echos. It is also doing a SYN/ACK request to ports 443 and 80. There is also a TCP protocol being used on port 80. 
+D6:
+
+<img width="735" height="138" alt="{E73A9F1E-14ED-4308-BB8A-F324E06E1C02}" src="https://github.com/user-attachments/assets/032f86b0-e095-43fc-9035-10ead2fd9412" />
+
+<img width="368" height="217" alt="{365C9FAB-690F-4C28-9D2F-BED4C2CF4463}" src="https://github.com/user-attachments/assets/250fb8ef-2507-400a-8d13-853b6dde833e" />
+
+
