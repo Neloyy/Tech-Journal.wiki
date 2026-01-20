@@ -1,0 +1,3 @@
+Passive reconnaissance is an attempt to gain information about targeted computers and networks without actively engaging with the systems. In active reconnaissance, in contrast, the attacker engages with the target system, typically conducting a port scan to find any open ports.
+
+Open source intelligence, Environmental assessment, Network examination and Physical searches are all examples of tools/methods involved in passive recon.
