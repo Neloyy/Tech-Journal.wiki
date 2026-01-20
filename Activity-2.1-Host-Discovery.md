@@ -18,3 +18,6 @@ D4:
 
 <img width="1273" height="331" alt="{15A67078-19EF-44DE-A573-AA26631D4B93}" src="https://github.com/user-attachments/assets/70e48ffd-7b1d-4a9b-b201-ab42b9476905" />
 
+D5:
+
+Well for starters I have noticed that the ICMP id is different and changing with each of the echos. 
