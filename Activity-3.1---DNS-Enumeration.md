@@ -5,7 +5,7 @@ Deliverable 1:
 
 Deliverable 2:
 
-<img width="864" height="594" alt="{91206442-168B-49CF-86AC-F0F2FA890DEB}" src="https://github.com/user-attachments/assets/7b4095be-7414-497a-8807-a9b7091c9dcc" />
+<img width="924" height="717" alt="{A227AF04-3560-4F6A-B495-8E4CBCB17EE3}" src="https://github.com/user-attachments/assets/8e2eb225-c175-424b-9922-2f538b8399cf" />
 
 Deliverable 3:
 
