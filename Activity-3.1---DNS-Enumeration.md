@@ -18,3 +18,7 @@ Deliverable 4:
 Deliverable 5:
 
 <img width="670" height="202" alt="{834BD8F3-F4A9-40C6-B0A8-47A02C0B138D}" src="https://github.com/user-attachments/assets/ada50290-a9d9-47da-b56a-4c3381728921" />
+
+Deliverable 6:
+
+<img width="898" height="232" alt="image" src="https://github.com/user-attachments/assets/573d0516-d219-4aa1-afcc-ed0e03f8d6f9" />
