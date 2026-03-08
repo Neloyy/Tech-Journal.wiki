@@ -27,3 +27,4 @@ Deliverable 7:
 
 <img width="771" height="455" alt="image" src="https://github.com/user-attachments/assets/44b092a9-25ad-4a8a-9292-44820ed30128" />
 
+[DNS code](https://github.com/laurathomas-roy/SEC-335/wiki/DNS-Enumeration#zone-transfer)
