@@ -1,0 +1,1 @@
+default scan: `sudo nmap IP`
