@@ -19,3 +19,11 @@ The hash is everything after the salt and the $ until the /
 Deliverable 4:
 
 <img width="1037" height="275" alt="image" src="https://github.com/user-attachments/assets/de47d967-a825-493d-88dd-ece1b1f6d635" />
+
+Deliverable 5:
+
+<img width="1361" height="194" alt="image" src="https://github.com/user-attachments/assets/83db2a7b-1d60-40fb-9686-15e5fd845e1b" />
+
+Deliverable 6:
+
+<img width="1357" height="167" alt="image" src="https://github.com/user-attachments/assets/45d83400-ded1-4574-b6ff-04ac26c1b7e7" />
