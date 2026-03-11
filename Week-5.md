@@ -2,7 +2,7 @@
 
 * [[Activity 6.1 Password Cracking]]
 * [[loot]]
-
+* [[ Pass cracking info ]]
 
 * [[etc_passwd.txt]]
 * [[etc_shadow.txt]]
