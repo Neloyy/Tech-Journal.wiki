@@ -31,3 +31,7 @@ Deliverable 6:
 Deliverable 7:
 
 [LOOT](https://github.com/Neloyy/Tech-Journal/wiki/loot)
+
+Deliverable 8:
+
+[INFO](https://github.com/Neloyy/Tech-Journal/wiki/Pass-cracking-info)
