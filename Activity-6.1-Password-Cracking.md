@@ -11,4 +11,7 @@ Deliverable 3:
 <img width="1325" height="57" alt="image" src="https://github.com/user-attachments/assets/56981435-8c6e-4c9b-bdac-45748574ddb8" />
 
 This is the salt: poPWvLT/CfA/sxS/
+
 The number of rounds is 1000
+
+The hash is everything after the salt and the $ until the /
