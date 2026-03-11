@@ -35,3 +35,7 @@ Deliverable 7:
 Deliverable 8:
 
 [INFO](https://github.com/Neloyy/Tech-Journal/wiki/Pass-cracking-info)
+
+Deliverable 9:
+
+I think the hardest part for me was figuring out JTR at first I tried using the whole rockyou.txt file and soon learned that it would take a whole day. So then i figured I could filter it for related names and that was much much faster.
