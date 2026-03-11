@@ -15,3 +15,7 @@ This is the salt: poPWvLT/CfA/sxS/
 The number of rounds is 1000
 
 The hash is everything after the salt and the $ until the /
+
+Deliverable 4:
+
+<img width="1037" height="275" alt="image" src="https://github.com/user-attachments/assets/de47d967-a825-493d-88dd-ece1b1f6d635" />
