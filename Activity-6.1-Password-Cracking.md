@@ -27,3 +27,7 @@ Deliverable 5:
 Deliverable 6:
 
 <img width="1357" height="167" alt="image" src="https://github.com/user-attachments/assets/45d83400-ded1-4574-b6ff-04ac26c1b7e7" />
+
+Deliverable 7:
+
+[LOOT](https://github.com/Neloyy/Tech-Journal/wiki/loot)
