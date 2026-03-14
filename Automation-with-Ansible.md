@@ -1,11 +1,11 @@
-SYS265 Ansible Lab Wiki
-Installing Ansible on Controller
-bashsudo apt update
+# SYS265 Ansible Lab Wiki
+
+## Installing Ansible on Controller
+```bash
+sudo apt update
 sudo apt install ansible sshpass python3-paramiko
 ansible --version
 ```
-
----
 
 ## Preparing Linux Hosts for Automation
 
@@ -13,30 +13,37 @@ ansible --version
 Created `/etc/sudoers.d/sys265` on controller, ansible01, and ansible02:
 ```
 deployer    ALL=(ALL)    NOPASSWD: ALL
-bashsudo chmod 0440 /etc/sudoers.d/sys265
-SSH Key Setup
+```
+```bash
+sudo chmod 0440 /etc/sudoers.d/sys265
+```
+
+### SSH Key Setup
 As deployer on controller:
-bashssh-keygen -t rsa
+```bash
+ssh-keygen -t rsa
 ssh-copy-id deployer@10.0.5.91
 ssh-copy-id deployer@10.0.5.92
 eval $(ssh-agent)
 ssh-add -t 14400
+```
 
-Preparing Windows Hosts for Automation
+## Preparing Windows Hosts for Automation
 From admin PowerShell on mgmt01 and wks01:
-powershellAdd-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+```powershell
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 Start-Service sshd
 Set-Service -Name sshd -StartupType 'Automatic'
-
 Set-ItemProperty -Path "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
-
 New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
-
 netsh advfirewall firewall add rule name="SSH" protocol=TCP dir=in localport=22 action=allow
+```
 
-Ansible Configuration Files
-ansible.cfg
-ini[defaults]
+## Ansible Configuration Files
+
+### ansible.cfg
+```ini
+[defaults]
 host_key_checking = false
 ```
 
@@ -53,10 +60,13 @@ mgmt01-jake
 
 [windows:vars]
 ansible_shell_type=powershell
+```
 
-Playbooks
-webmin.yml
-yaml---
+## Playbooks
+
+### webmin.yml
+```yaml
+---
 - name: webmin SYS265
   hosts: webmin
   become: true
@@ -71,15 +81,21 @@ yaml---
         port: 10000/tcp
         permanent: true
         state: enabled
-nginx.yml
-yaml---
+```
+
+### nginx.yml
+```yaml
+---
 - name: install nginx SYS265
   hosts: ansible01-jake
   become: true
   roles:
     - geerlingguy.nginx
-windows_software.yml
-yaml---
+```
+
+### windows_software.yml
+```yaml
+---
 - name: install windows applications
   hosts: windows
   tasks:
@@ -90,3 +106,4 @@ yaml---
           - 7zip
           - notepadplusplus
         state: present
+```
