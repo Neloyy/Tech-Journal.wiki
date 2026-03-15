@@ -11,3 +11,9 @@ Deliverable 3:
 <img width="957" height="532" alt="image" src="https://github.com/user-attachments/assets/4acb3803-997b-4989-bb4c-d5ab08677d9b" />
 
 (hard to capture everything in one image but the kali machine on top is connected I first ran the commands in a powershell command got the error than tried to runit again after fix and discovered pasting into the shell does work so I ran on prompt like the lab showed)
+
+Deliverable 4:
+
+<img width="957" height="239" alt="image" src="https://github.com/user-attachments/assets/32216972-380b-497c-872a-70661fd55ff5" />
+<img width="947" height="99" alt="image" src="https://github.com/user-attachments/assets/a23f8574-a851-43b0-85c5-7d75e2597d2c" />
+
