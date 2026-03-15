@@ -17,3 +17,6 @@ Deliverable 4:
 <img width="957" height="239" alt="image" src="https://github.com/user-attachments/assets/32216972-380b-497c-872a-70661fd55ff5" />
 <img width="947" height="99" alt="image" src="https://github.com/user-attachments/assets/a23f8574-a851-43b0-85c5-7d75e2597d2c" />
 
+Deliverable 5:
+
+https://github.com/Neloyy/Tech-Journal/wiki/ReverseShells
