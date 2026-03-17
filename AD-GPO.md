@@ -33,5 +33,5 @@ Use `Get-WinEvent` to filter the System log for the GPO software install event:
 Get-WinEvent -LogName System | Where-Object {
     $_.ProviderName -eq "Application Management Group Policy" -and
     $_.Message -like "*PuTTY*succeeded*"
-} | Select-Object -First 1 | Format-List TimeCreated, Id, Message
+} | Select-Object -First 1 | Format-List TimeCreated, Id, Messag
 ```
