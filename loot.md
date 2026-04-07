@@ -15,3 +15,4 @@
 | gandalf.grey    | gandalfrockyou  | SSH |
 | galadriel       | galadrielarwen111 | SSH |
 | boromir         | BoRomir2000Z    | SSH   |
+| gandalf         | shallnotpass    | http |
