@@ -1,3 +1,7 @@
 Deliverable 1:
 
 <img width="406" height="298" alt="{E9DB7DD1-CB0A-45E4-AA9A-6A5F1DDA79E6}" src="https://github.com/user-attachments/assets/53c81522-20ce-4609-9cb4-57bc9b03e52c" />
+
+Deliverable 2:
+
+<img width="624" height="424" alt="{4E9C7E37-A355-4EA0-82FB-0741C4DC76DE}" src="https://github.com/user-attachments/assets/81d01409-bf4c-4908-aed0-63817c515dab" />
