@@ -60,4 +60,4 @@ rarely blocked by firewalls.
 
 
 ## Reference
-- [HackTricks Windows Shells](https://book.hacktricks.xyz/shells/shells/windows)
+- [HackTricks Windows Shells][(https://book.hacktricks.xyz/shells/shells/windows](https://hacktricks.wiki/en/generic-hacking/reverse-shells/full-ttys.html#reversessh))
