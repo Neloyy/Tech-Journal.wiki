@@ -24,3 +24,7 @@ Reverse Shell info:
 
 <img width="696" height="196" alt="{B779EE3E-0913-4E31-8C20-8BCEB1B528F2}" src="https://github.com/user-attachments/assets/2e5f6f77-477e-4f6b-b0ff-0f67d048515b" />
 
+Looking for weak perms:
+
+<img width="592" height="660" alt="{A05905BD-CA0D-42E0-95F3-BF97C2C948AB}" src="https://github.com/user-attachments/assets/f46ab0de-be9e-44a7-baa6-ece4575d031d" />
+
