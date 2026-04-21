@@ -20,5 +20,7 @@ Pushed anything to repo
 
 <img width="684" height="136" alt="{1AF96D0B-701D-4627-BFC2-46F3118EEB7F}" src="https://github.com/user-attachments/assets/360f1303-13b5-46b0-bb32-bfa0db35d7a7" />
 
+Reverse Shell info:
+
 <img width="696" height="196" alt="{B779EE3E-0913-4E31-8C20-8BCEB1B528F2}" src="https://github.com/user-attachments/assets/2e5f6f77-477e-4f6b-b0ff-0f67d048515b" />
 
