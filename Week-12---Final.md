@@ -12,3 +12,13 @@ Found backup admin creds:
 
 <img width="1030" height="266" alt="{C9F392C8-95D6-45B2-B8CC-F0BD43DBEFB9}" src="https://github.com/user-attachments/assets/5681d52c-5683-46f0-b625-095e0682730a" />
 
+Listening on any port:
+
+Pushed anything to repo
+
+<img width="565" height="135" alt="{D0516510-B43B-4969-8573-51A21E089048}" src="https://github.com/user-attachments/assets/ed84664a-19c3-4e23-9fb4-175444d1e097" />
+
+
+<img width="684" height="136" alt="{1AF96D0B-701D-4627-BFC2-46F3118EEB7F}" src="https://github.com/user-attachments/assets/360f1303-13b5-46b0-bb32-bfa0db35d7a7" />
+
+
