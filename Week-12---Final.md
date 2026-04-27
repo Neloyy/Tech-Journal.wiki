@@ -100,4 +100,7 @@ rebooted target and was in:
 
 looking for user/root flags:
 
+Only found root_flag: 
+
+<img width="626" height="78" alt="image" src="https://github.com/user-attachments/assets/adab33ce-2a52-4052-b6cf-0ad0f0126acd" />
 
