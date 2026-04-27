@@ -68,5 +68,10 @@ Went looking for other vunrabilites:
 
 <img width="1245" height="887" alt="image" src="https://github.com/user-attachments/assets/d5fedb03-908e-48f8-9d30-993b010d12d9" />
 
+Found an exploit matching the wise care service running
+
 <img width="1266" height="169" alt="image" src="https://github.com/user-attachments/assets/f7442bd1-f7a0-4b80-b619-8c37714604f0" />
+
+<img width="1279" height="80" alt="image" src="https://github.com/user-attachments/assets/6085160b-986b-4e38-8206-2a2f9a3729c9" />
+
 
