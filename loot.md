@@ -16,3 +16,4 @@
 | galadriel       | galadrielarwen111 | SSH |
 | boromir         | BoRomir2000Z    | SSH   |
 | gandalf         | shallnotpass    | http |
+| gloin           | Moria2Featon6   |      |
