@@ -44,3 +44,7 @@ User flag:
 
 # PrancingPony
 
+Nmap scan of open ports:
+
+<img width="763" height="294" alt="image" src="https://github.com/user-attachments/assets/4c673367-a391-4bcb-bf4a-0dda3beffbc3" />
+
