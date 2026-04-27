@@ -74,3 +74,10 @@ Found an exploit matching the wise care service running
 
 <img width="1266" height="77" alt="image" src="https://github.com/user-attachments/assets/f801a741-cad3-45c7-9343-141d0a3325fb" />
 
+Created reverse shell payload:
+
+<img width="1105" height="178" alt="image" src="https://github.com/user-attachments/assets/2200918a-47fe-4816-ab5a-13b1ade5ab18" />
+
+Sent over via scp:
+
+<img width="692" height="114" alt="image" src="https://github.com/user-attachments/assets/e1ea66fd-58d0-4407-8248-1061b2325ca8" />
