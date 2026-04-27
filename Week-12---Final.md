@@ -60,3 +60,10 @@ able to ssh in:
 
 <img width="669" height="112" alt="image" src="https://github.com/user-attachments/assets/b00669b2-5015-4073-954c-39df29f6805f" />
 
+Userflag:
+
+<img width="434" height="70" alt="image" src="https://github.com/user-attachments/assets/b9a05d8f-14d0-4ccd-a6c2-dd6d4db04c70" />
+
+Went looking for other vunrabilites:
+
+<img width="1245" height="887" alt="image" src="https://github.com/user-attachments/assets/d5fedb03-908e-48f8-9d30-993b010d12d9" />
