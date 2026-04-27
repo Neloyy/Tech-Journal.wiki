@@ -28,4 +28,6 @@ Looking for weak perms:
 
 <img width="1009" height="840" alt="image" src="https://github.com/user-attachments/assets/f890fd0a-ab7e-45ad-86d9-fded4933cb34" />
 
+use /usr/bin/find to get root access
+
 <img width="1004" height="180" alt="image" src="https://github.com/user-attachments/assets/13e5ac1a-8270-4102-9073-1bf3bcdc8fd7" />
