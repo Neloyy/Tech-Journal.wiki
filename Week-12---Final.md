@@ -31,3 +31,7 @@ Looking for weak perms:
 use /usr/bin/find to get root access
 
 <img width="1004" height="180" alt="image" src="https://github.com/user-attachments/assets/13e5ac1a-8270-4102-9073-1bf3bcdc8fd7" />
+
+Found root flag:
+
+<img width="417" height="58" alt="image" src="https://github.com/user-attachments/assets/7ff0e956-086e-4135-962f-a1379e33eeb7" />
