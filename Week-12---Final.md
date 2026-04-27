@@ -95,3 +95,9 @@ rebooted target and was in:
 
 <img width="637" height="185" alt="image" src="https://github.com/user-attachments/assets/d73ec884-6bd7-4e25-a06e-c2e5fd183b14" />
 
+<img width="299" height="87" alt="image" src="https://github.com/user-attachments/assets/94b19223-27d1-4254-9ff8-dfd7e5eefadb" />
+
+
+looking for user/root flags:
+
+
