@@ -67,3 +67,6 @@ Userflag:
 Went looking for other vunrabilites:
 
 <img width="1245" height="887" alt="image" src="https://github.com/user-attachments/assets/d5fedb03-908e-48f8-9d30-993b010d12d9" />
+
+<img width="1266" height="169" alt="image" src="https://github.com/user-attachments/assets/f7442bd1-f7a0-4b80-b619-8c37714604f0" />
+
