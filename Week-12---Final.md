@@ -26,6 +26,6 @@ Reverse Shell info:
 
 Looking for weak perms:
 
-<img width="592" height="660" alt="{A05905BD-CA0D-42E0-95F3-BF97C2C948AB}" src="https://github.com/user-attachments/assets/f46ab0de-be9e-44a7-baa6-ece4575d031d" />
+<img width="1009" height="840" alt="image" src="https://github.com/user-attachments/assets/f890fd0a-ab7e-45ad-86d9-fded4933cb34" />
 
 <img width="1004" height="180" alt="image" src="https://github.com/user-attachments/assets/13e5ac1a-8270-4102-9073-1bf3bcdc8fd7" />
