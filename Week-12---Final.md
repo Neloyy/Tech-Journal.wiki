@@ -86,9 +86,7 @@ moved location:
 
 <img width="685" height="311" alt="image" src="https://github.com/user-attachments/assets/c926ca66-d53d-4aa9-b5d2-a885c304ca14" />
 
-<img width="685" height="311" alt="image" src="https://github.com/user-attachments/assets/c926ca66-d53d-4aa9-b5d2-a885c304ca14" />
 
 Start listening:
 
-<img width="468" height="104" alt="image" src="https://github.com/user-attachments/assets/3f6af22b-a91d-4611-8d77-1227135b8cf3" />
 <img width="468" height="104" alt="image" src="https://github.com/user-attachments/assets/3f6af22b-a91d-4611-8d77-1227135b8cf3" />
