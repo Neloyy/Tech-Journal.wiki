@@ -81,3 +81,14 @@ Created reverse shell payload:
 Sent over via scp:
 
 <img width="692" height="114" alt="image" src="https://github.com/user-attachments/assets/e1ea66fd-58d0-4407-8248-1061b2325ca8" />
+
+moved location:
+
+<img width="685" height="311" alt="image" src="https://github.com/user-attachments/assets/c926ca66-d53d-4aa9-b5d2-a885c304ca14" />
+
+<img width="685" height="311" alt="image" src="https://github.com/user-attachments/assets/c926ca66-d53d-4aa9-b5d2-a885c304ca14" />
+
+Start listening:
+
+<img width="468" height="104" alt="image" src="https://github.com/user-attachments/assets/3f6af22b-a91d-4611-8d77-1227135b8cf3" />
+<img width="468" height="104" alt="image" src="https://github.com/user-attachments/assets/3f6af22b-a91d-4611-8d77-1227135b8cf3" />
