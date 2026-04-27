@@ -52,4 +52,7 @@ check services running on open ports:
 
 <img width="1086" height="562" alt="image" src="https://github.com/user-attachments/assets/4a4f3943-da4e-49c4-93a7-26bc5356a426" />
 
+Using past credentials I was able to find the user and password:
+
+<img width="1261" height="262" alt="image" src="https://github.com/user-attachments/assets/7a94f20f-774a-44c6-9eb0-76bf3906d70a" />
 
