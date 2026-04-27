@@ -35,3 +35,8 @@ use /usr/bin/find to get root access
 Found root flag:
 
 <img width="417" height="58" alt="image" src="https://github.com/user-attachments/assets/7ff0e956-086e-4135-962f-a1379e33eeb7" />
+
+User flag:
+
+<img width="438" height="53" alt="image" src="https://github.com/user-attachments/assets/23dbe06a-4151-40cc-b5c6-93a615c36546" />
+
