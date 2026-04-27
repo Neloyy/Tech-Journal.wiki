@@ -48,3 +48,8 @@ Nmap scan of open ports:
 
 <img width="763" height="294" alt="image" src="https://github.com/user-attachments/assets/4c673367-a391-4bcb-bf4a-0dda3beffbc3" />
 
+check services running on open ports:
+
+<img width="1086" height="562" alt="image" src="https://github.com/user-attachments/assets/4a4f3943-da4e-49c4-93a7-26bc5356a426" />
+
+
