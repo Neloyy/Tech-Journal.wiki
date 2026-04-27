@@ -72,6 +72,5 @@ Found an exploit matching the wise care service running
 
 <img width="1266" height="169" alt="image" src="https://github.com/user-attachments/assets/f7442bd1-f7a0-4b80-b619-8c37714604f0" />
 
-<img width="1279" height="80" alt="image" src="https://github.com/user-attachments/assets/6085160b-986b-4e38-8206-2a2f9a3729c9" />
-
+<img width="1266" height="77" alt="image" src="https://github.com/user-attachments/assets/f801a741-cad3-45c7-9343-141d0a3325fb" />
 
