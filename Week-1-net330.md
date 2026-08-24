@@ -1,48 +1,15 @@
 password = badpassword
 
 
-how to change password for catalyst 3750? how to reset?
+<html>
+<body>
+<!--StartFragment--><div class="gE iv gt" style="font-size: 0.875rem; padding: 20px 0px 0px; cursor: auto; color: rgb(34, 34, 34); font-family: &quot;Google Sans&quot;, Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><br class="Apple-interchange-newline">
+Hawke, Carter <carter.hawke@mymail.champlain.edu> | Hawke, Carter <carter.hawke@mymail.champlain.edu> | 2:36 PM (0 minutes ago) |   |  
+-- | -- | -- | -- | --
+Hawke, Carter <carter.hawke@mymail.champlain.edu>
+to me | to me
+to me
 
-[cisco reference](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-2950-series-switches/12040-pswdrec-2900xl.html)
-
-download putty https://putty.org/index.html
-connect usba cable to computer and serial to console port on switch
-Change COM1 to COM3 or whatever it shows up as in devices with telnet
-unplug switch and hold down mode button for ~15 seconds and the led SYST will be flashing
-in console
-
-flash_init Initializing Flash...
-load_helper not needed for 3750, Loads helper files and extended commands from flash memory so that you can view directory contents or manipulate configuration files
-dir flash: shows directory of all the files saved inside the network switch's internal memory
-rename flash:config.text flash:config.old file exists 5a. delete existing config 5b. delete flash:config.old
-rename flash:config.text flash:config.old hides the old config from the switch
-boot factory boot, default config
-n no
-en english
-rename flash:config.old flash:config.text enter
-copy flash:config.text system:running-config enter
-configure terminal
-
-Sw1(config)#enable secret <new_secret_password>
-
-
-
-!--- To overwrite existing enable password
-
-Sw1(config)#enable password <new_enable_password>
-
-
-!--- To overwrite existing vty password
-
-Sw1(config)#line vty 0 15
-Sw1(config-line)#password <new_vty_password>
-
-Sw1(config-line)#login
-
-
-!--- To overwrite existing console password
-
-Sw1(config-line)#line con 0
-Sw1(config-line)#password <new_console_password> 
-exit config-line with exit
-write memory
+</div><div id=":12z" style="color: rgb(34, 34, 34); font-family: &quot;Google Sans&quot;, Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div id=":130"><div class="KKSLrd"></div><div class="qQVYZb"></div></div><div class="utdU2e" id="avWBGd-96"></div><div class="wl4W9b" jsaction="LNSvUb:.CLIENT;xSdBYb:.CLIENT;CDWmBe:.CLIENT;EtHLdc:.CLIENT;pQnh7:.CLIENT;pKHw7e:.CLIENT;Z03mxd:.CLIENT;NZLNxf:.CLIENT;bXglpe:.CLIENT;mzh2Bc:.CLIENT" style="display: flex;"></div></div><div class="   " style="color: rgb(34, 34, 34); font-family: &quot;Google Sans&quot;, Roboto, RobotoDraft, Helvetica, Arial, sans-serif; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="aHl" id="avWBGd-97" style="margin-left: -38px;"></div><div id=":12j" tabindex="-1"></div><div class="ii gt " jslog="20277; u014N:xr6bB; 1:WyIjdGhyZWFkLWY6MTg3NDQzMDgyODkwOTUxMDM2OCJd; 4:WyIjbXNnLWY6MTg3NDQzMDg4OTUwNjE5NjMzNiIsbnVsbCxudWxsLG51bGwsMiwxLFsxLDAsMF0sMjY0LDE5MzYsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLDEsbnVsbCxudWxsLFswXSxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCwwLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxbMSwwXSwwXQ.." id=":132" style="color: rgb(34, 34, 34); direction: ltr; margin: 8px 0px 0px; padding: 0px; position: relative; font-size: 0.875rem; overflow-x: hidden;"><div class="a3s aiL " id=":131" style="direction: ltr; font: small / 1.5 Arial, Helvetica, sans-serif; overflow: auto hidden; position: relative;"><div id="avWBGd-100"><div dir="ltr">how to change password for catalyst 3750?<br>how to reset?<br><br>[cisco reference](<a href="https://www.cisco.com/c/en/us/support/docs/switches/catalyst-2950-series-switches/12040-pswdrec-2900xl.html" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://www.cisco.com/c/en/us/support/docs/switches/catalyst-2950-series-switches/12040-pswdrec-2900xl.html&amp;source=gmail&amp;ust=1787682998936000&amp;usg=AOvVaw2-r2skvhm9oItpXPDeNLU7" style="color: rgb(17, 85, 204);">https://www.cisco.<wbr>com/c/en/us/support/docs/<wbr>switches/catalyst-2950-series-<wbr>switches/12040-pswdrec-2900xl.<wbr>html</a>)<br>1. download putty<span> </span><a href="https://putty.org/index.html" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://putty.org/index.html&amp;source=gmail&amp;ust=1787682998937000&amp;usg=AOvVaw2seQ2ZsKCLk8KqCKpAlZHW" style="color: rgb(17, 85, 204);">https://putty.org/index.html</a><br>2. connect usba cable to computer and serial to console port on switch<br>3. Change COM1 to COM3 or whatever it shows up as in devices with telnet<br>4. unplug switch and hold down mode button for ~15 seconds and the led SYST will be flashing<br><br>in console<br>1. ``` flash_init ``` Initializing Flash...<br>2. ``` load_helper ``` not needed for 3750, Loads helper files and extended commands from flash memory so that you can view directory contents or manipulate configuration files<br>3. ``` dir flash: ``` shows directory of all the files saved inside the network switch's internal memory<br>4. ``` rename flash:config.text flash:config.old ``` file exists<br>5a. delete existing config<br>5b. ``` delete flash:config.old ```<br>6. ``` rename flash:config.text flash:config.old ``` hides the old config from the switch<br>7. ``` boot ``` factory boot, default config<br>8. ``` n ``` no<br>9. ``` en ``` english<br>10. ``` rename flash:config.old flash:config.text ``` enter<br>11. ``` copy flash:config.text system:running-config ``` enter<br>12. ``` configure terminal ```<br><br>```!--- To overwrite existing secret password<br><br>Sw1(config)#enable secret &lt;new_secret_password&gt;<br><br><br><br>!--- To overwrite existing enable password<br><br>Sw1(config)#enable password &lt;new_enable_password&gt;<br><br><br>!--- To overwrite existing vty password<br><br>Sw1(config)#line vty 0 15<br>Sw1(config-line)#password &lt;new_vty_password&gt;<br><br>Sw1(config-line)#login<br><br><br>!--- To overwrite existing console password<br><br>Sw1(config-line)#line con 0<br>Sw1(config-line)#password &lt;new_console_password&gt;<br>```<br><br>13. exit config-line with ``` exit ```<br>14. ``` write memory ```<br><br>1841 router</div></div></div></div></div><!--EndFragment-->
+</body>
+</html>
