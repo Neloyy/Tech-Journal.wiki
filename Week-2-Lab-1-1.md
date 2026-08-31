@@ -4,6 +4,21 @@ connected to router with putty COM4
 Would you like to enter the initial configuration dialog? [yes/no]: n
 Would you like to terminate autoinstall? [yes]: y
 
+Cisco commands:
+
+enable
+
+conf t
+
+interface FastEthernet0/1
+
+ip address 192.168.3.1 255.255.255.0
+
+exit 
+
+interface FastEthernet0/1
+
+ip address 192.168.1.1 255.255.255.0
 
 Kali Commands:
 
