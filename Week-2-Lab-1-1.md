@@ -24,3 +24,7 @@ Kali Commands:
 
 sudo ip addr add 192.168.3.2/24 dev eth0
 ```
+
+Ran into issue with ping connect: Network Unreachable
+
+Had to set default gateway in setting.
