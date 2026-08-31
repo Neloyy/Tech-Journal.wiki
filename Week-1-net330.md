@@ -6,7 +6,7 @@ how to reset?
 [cisco reference](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-2950-series-switches/12040-pswdrec-2900xl.html)
 1. download putty https://putty.org/index.html
 2. connect usba cable to computer and serial to console port on switch
-3. Change COM1 to COM3 or whatever it shows up as in devices with telnet
+3. Change COM1 to COM3 or whatever it shows up as in devices with telnet( had to fight with putty with a little to figure this out)
 4. unplug switch and hold down mode button for ~15 seconds and the led SYST will be flashing
 
 in console
