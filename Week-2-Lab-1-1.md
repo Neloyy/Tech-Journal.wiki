@@ -1,0 +1,1 @@
+connected to router with putty COM4
