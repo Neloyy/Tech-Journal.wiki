@@ -1,15 +1,10 @@
 
-<body>
-<!--StartFragment-->
-VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address
--- | -- | -- | -- | -- | --
-1 | Management | 250 |   |   |  
-100 | FacStaff | 200 |   |   |  
-110 | Student | 450 |   |   |  
-130 | StuLab1 | 35 |   |   |  
-140 | StuLab2 | 65 |   |   |  
-200 | StuWireless | 1024 |   |   |  
-210 | FSWireless | 650 |   |   |  
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
+| VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address |
+|------|-------------|--------------|-----------------|-----------------|-----------------|
+| 1 | Management | 250 | 172.16.14.0/24 | 255.255.255.0 | 172.16.14.1 |
+| 100 | FacStaff | 200 | 172.16.15.0/24 | 255.255.255.0 | 172.16.15.1 |
+| 110 | Student | 450 | 172.16.12.0/23 | 255.255.254.0 | 172.16.12.1 |
+| 130 | StuLab1 | 35 | 172.16.16.128/26 | 255.255.255.192 | 172.16.16.129 |
+| 140 | StuLab2 | 65 | 172.16.16.0/25 | 255.255.255.128 | 172.16.16.1 |
+| 200 | StuWireless | 1024 | 172.16.0.0/21 | 255.255.248.0 | 172.16.0.1 |
+| 210 | FSWireless | 650 | 172.16.8.0/22 | 255.255.252.0 | 172.16.8.1 |
