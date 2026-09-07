@@ -17,7 +17,7 @@
 1. 130 StuLab1	/26 (64)	62	10.2.16.128 to 10.2.16.191
 
 
-Useful commands for class 
+Useful commands for Lab:
 
 ```
 (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
