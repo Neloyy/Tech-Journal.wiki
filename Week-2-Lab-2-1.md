@@ -30,12 +30,18 @@ Useful commands for Lab:
 ```
 
 Trunk Settings: 
+
 East1: 100,110
+
 East2: 100,110,130
+
 West1: 100,110
+
 West2: 100,110,140
 
+
 East Core: 100,110,130, 140
+
 West Core: 100,110,130, 140
 
 
