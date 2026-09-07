@@ -28,3 +28,17 @@ Useful commands for Lab:
 (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
 
 ```
+
+Trunk Settings: 
+East1: 100,110
+East2: 100,110,130
+West1: 100,110
+West2: 100,110,140
+
+East Core: 100,110,130, 140
+West Core: 100,110,130, 140
+
+
+
+
+
