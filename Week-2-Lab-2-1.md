@@ -1,4 +1,4 @@
-<html>
+
 <body>
 <!--StartFragment-->
 VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address
@@ -13,4 +13,3 @@ VLAN | VLAN_NAME | Hosts Needed | Network | Netmask | Router Address
 
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
-</html>
