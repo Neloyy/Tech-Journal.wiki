@@ -15,3 +15,12 @@
 1. 100 FacStaff	/24 (256)	254	10.2.15.0 to 10.2.15.255
 1. 140 StuLab2	/25 (128)	126	10.2.16.0 to 10.2.16.127
 1. 130 StuLab1	/26 (64)	62	10.2.16.128 to 10.2.16.191
+
+
+Useful commands for class 
+
+```
+(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
+
+```
