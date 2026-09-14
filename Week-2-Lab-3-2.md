@@ -10,4 +10,7 @@ ip address 10.2.14.1 255.255.255.0
 no shutdown
 ```
 
+
+Ping for lab:
+
 <img width="1098" height="126" alt="{A1F8D383-6F32-49AB-AE58-4C26EE80D6BC}" src="https://github.com/user-attachments/assets/94f0dadf-375b-4178-8443-3d8365a07ffa" />
