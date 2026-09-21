@@ -5,6 +5,7 @@ ip routing
 show ip route
 
 switchport trunk encapsulation dot1q
+copy running-config startup-config
 
 ```
 
