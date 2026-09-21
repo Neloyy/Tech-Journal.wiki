@@ -4,6 +4,8 @@ Commands used
 ip routing
 show ip route
 
+switchport trunk encapsulation dot1q
+
 ```
 
 VLAN Name | VLAN # | Net/Mask | Default Gateway
