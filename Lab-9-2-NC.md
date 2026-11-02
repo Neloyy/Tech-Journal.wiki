@@ -24,7 +24,6 @@ interface fa0/0
 end
 
 Pacific:
-
 enable
 configure terminal
 hostname Pacific-ISP
