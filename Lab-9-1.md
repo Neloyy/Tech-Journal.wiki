@@ -4,6 +4,8 @@
 
 <img width="676" height="292" alt="{8AB72975-8F7B-468E-AF06-5E4C3D4FAE12}" src="https://github.com/user-attachments/assets/512fb8b9-b3f0-4e69-80f7-c585aebd404c" />
 
+<img width="1329" height="100" alt="{41FCF3B6-CE98-4D66-AD9A-0822BBE99161}" src="https://github.com/user-attachments/assets/7df25af6-84f1-4eda-a078-db1f14401b2f" />
+
 
 
 commands run:
@@ -67,3 +69,25 @@ interface vlan 10
  no shutdown
 end
 ```
+
+```
+
+configure terminal
+ip routing
+router ospf 1
+ network 172.16.5.0 0.0.0.255 area 0
+ network 172.16.6.0 0.0.0.255 area 0
+ network 172.16.10.0 0.0.0.255 area 0
+end
+
+configure terminal
+router ospf 1
+ network 172.16.10.0 0.0.0.255 area 0
+ network 172.16.0.0 0.0.0.3 area 0
+end
+
+configure terminal
+router ospf 1
+ network 172.16.0.0 0.0.0.3 area 0
+ network 172.16.20.0 0.0.0.255 area 0
+end
