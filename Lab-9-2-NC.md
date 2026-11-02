@@ -1,0 +1,68 @@
+
+
+commands run:
+
+```
+BTV-Router:
+configure terminal
+interface fa0/1
+ ip address 192.168.2.2 255.255.255.252
+ no shutdown
+end
+
+
+VT-ISP:
+enable
+configure terminal
+hostname Vermont-ISP
+interface fa0/1
+ ip address 192.168.2.1 255.255.255.252
+ no shutdown
+interface fa0/0
+ ip address 192.168.1.1 255.255.255.252
+ no shutdown
+end
+
+Pacific:
+
+enable
+configure terminal
+hostname Pacific-ISP
+interface fa0/0
+ ip address 192.168.1.2 255.255.255.252
+ no shutdown
+interface fa0/1
+ ip address 192.168.3.1 255.255.255.252
+ no shutdown
+interface s0/1/0
+ ip address 192.168.4.1 255.255.255.252
+ clock rate 2000000
+ no shutdown
+end
+
+
+Partner:
+enable
+configure terminal
+hostname Partner-Co
+interface fa0/0
+ ip address 192.168.3.2 255.255.255.252
+ no shutdown
+interface fa0/1
+ ip address 10.15.6.1 255.255.255.0
+ no shutdown
+end
+
+Costumer:
+enable
+configure terminal
+hostname Customer-Co
+interface s0/1/0
+ ip address 192.168.4.2 255.255.255.252
+ no shutdown
+interface fa0/0
+ ip address 10.200.24.1 255.255.255.0
+ no shutdown
+end
+
+```
