@@ -64,4 +64,14 @@ interface fa0/0
  no shutdown
 end
 
+
+configure terminal
+ip route 0.0.0.0 0.0.0.0 192.168.2.1
+router ospf 1
+ default-information originate
+exit
+router bgp 3033
+ neighbor 192.168.2.1 remote-as 1010
+ redistribute ospf 1
+end
 ```
