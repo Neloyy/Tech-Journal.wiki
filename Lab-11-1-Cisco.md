@@ -1,5 +1,11 @@
 enable passwd: cisco
 
+Screen shots:
+
+<img width="685" height="597" alt="{62E1080C-24E7-43B8-9FDB-31B5C9B0D159}" src="https://github.com/user-attachments/assets/eb84dace-e701-427b-8ddc-e4106a724acf" />
+<img width="630" height="354" alt="{1EA8EB7A-E457-4195-BB7F-7AC3C43538A3}" src="https://github.com/user-attachments/assets/f2d6d531-8f8b-47b8-a81f-2f2e0c8ae206" />
+
+
 Commands used:
 ```
 
