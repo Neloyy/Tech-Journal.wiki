@@ -1,6 +1,7 @@
 enable passwd: cisco
 
 Screen shots:
+<img width="1278" height="703" alt="{9C7DDE19-E1BC-4255-88F0-FA8B970F6C4E}" src="https://github.com/user-attachments/assets/8d68720e-43d1-4110-9922-b4564de5b210" />
 
 <img width="685" height="597" alt="{62E1080C-24E7-43B8-9FDB-31B5C9B0D159}" src="https://github.com/user-attachments/assets/eb84dace-e701-427b-8ddc-e4106a724acf" />
 <img width="630" height="354" alt="{1EA8EB7A-E457-4195-BB7F-7AC3C43538A3}" src="https://github.com/user-attachments/assets/f2d6d531-8f8b-47b8-a81f-2f2e0c8ae206" />
