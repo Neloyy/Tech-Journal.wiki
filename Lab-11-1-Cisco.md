@@ -26,6 +26,8 @@ R2(config-if)# ip access-group EXTEND-1 out
 R2(config-if)# end
 R2# copy running-config startup-config
 ```
+
+```
 R1# configure terminal
 R1(config)# ip access-list extended BONUS-SERVERS
 ! Bonus A: ISP cannot reach File Server
@@ -43,6 +45,4 @@ R1(config)# interface fastethernet0/0
 R1(config-if)# ip access-group BONUS-SERVERS out
 R1(config-if)# end
 R1# copy running-config startup-config
-```
-
 ```
