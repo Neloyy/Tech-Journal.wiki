@@ -164,3 +164,21 @@ interface gigabitEthernet0/1
 end
 write memory
 ```
+
+Data-center:
+
+```
+enable
+configure terminal
+hostname Data-Center-Core
+no ip domain-lookup
+interface gigabitEthernet0/1
+ description Link to Hospital-Router
+ switchport mode access
+interface range fastEthernet0/1 - 2
+ description Servers
+ switchport mode access
+ spanning-tree portfast
+end
+write memory
+```
