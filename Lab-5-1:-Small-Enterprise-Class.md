@@ -7,3 +7,57 @@
 | 1 | Default (Services) | 150 | 10.20.7.0/24 | 255.255.255.0 | 10.20.7.1 - 10.20.7.254 | 10.20.7.1 | 10.20.7.51 - 10.20.7.254 |
 
 <img width="1427" height="665" alt="image" src="https://github.com/user-attachments/assets/680be389-4e59-416a-9889-58ac87af6eb1" />
+
+Commands used:
+
+```
+
+enable
+configure terminal
+hostname Hospital-Router
+no ip domain-lookup
+ip routing
+vlan 10
+ name Clinic
+vlan 20
+ name Visitor
+vlan 30
+ name Office
+vlan 40
+ name Counseling
+exit
+interface vlan 1
+ description Default-Services
+ ip address 10.20.7.1 255.255.255.0
+ no shutdown
+interface vlan 10
+ description Clinic
+ ip address 10.20.0.1 255.255.254.0
+ no shutdown
+interface vlan 20
+ description Visitor
+ ip address 10.20.2.1 255.255.254.0
+ no shutdown
+interface vlan 30
+ description Office
+ ip address 10.20.4.1 255.255.254.0
+ no shutdown
+interface vlan 40
+ description Counseling
+ ip address 10.20.6.1 255.255.255.0
+ no shutdown
+interface range gigabitEthernet1/0/1 - 2
+ description Trunks to North-Core and South-Core
+ switchport mode trunk
+ no shutdown
+interface gigabitEthernet1/0/3
+ description Link to Data-Center-Core
+ switchport mode access
+ switchport access vlan 1
+ no shutdown
+end
+write memory
+
+```
+
+
