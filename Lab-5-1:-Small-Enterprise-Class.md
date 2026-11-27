@@ -182,3 +182,18 @@ interface range fastEthernet0/1 - 2
 end
 write memory
 ```
+
+```
+enable
+configure terminal
+interface vlan 10
+ ip helper-address 10.20.7.2
+interface vlan 20
+ ip helper-address 10.20.7.2
+interface vlan 30
+ ip helper-address 10.20.7.2
+interface vlan 40
+ ip helper-address 10.20.7.2
+end
+write memory
+```
