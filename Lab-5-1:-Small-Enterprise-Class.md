@@ -59,5 +59,52 @@ end
 write memory
 
 ```
+North-core:
 
+```
+enable
+configure terminal
+hostname North-Core
+no ip domain-lookup
+vlan 10
+ name Clinic
+vlan 20
+ name Visitor
+vlan 30
+ name Office
+vlan 40
+ name Counseling
+exit
+interface range gigabitEthernet0/1 - 2
+ description Gi0/1 to Router, Gi0/2 to North-Wing-Edge
+ switchport mode trunk
+end
+write memory
+```
+
+South-Core:
+
+```
+enable
+configure terminal
+hostname South-Core
+no ip domain-lookup
+vlan 10
+ name Clinic
+vlan 20
+ name Visitor
+vlan 30
+ name Office
+vlan 40
+ name Counseling
+exit
+interface range gigabitEthernet0/1 - 2
+ description Gi0/1 to Router, Gi0/2 to South-Wing-Edge
+ switchport mode trunk
+interface fastEthernet0/24
+ description Trunk to Counseling-Edge
+ switchport mode trunk
+end
+write memory
+```
 
