@@ -108,3 +108,59 @@ end
 write memory
 ```
 
+Counsel-edge
+
+```
+enable
+configure terminal
+hostname Counseling-Edge
+no ip domain-lookup
+vlan 40
+ name Counseling
+exit
+interface range fastEthernet0/1 - 10
+ description Counseling
+ switchport mode access
+ switchport access vlan 40
+ spanning-tree portfast
+interface gigabitEthernet0/1
+ description Trunk to South-Core
+ switchport mode trunk
+end
+write memory
+```
+
+North-edge
+```
+enable
+configure terminal
+hostname North-Wing-Edge
+no ip domain-lookup
+vlan 10
+ name Clinic
+vlan 20
+ name Visitor
+vlan 30
+ name Office
+exit
+interface range fastEthernet0/1 - 6
+ description Clinic
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface range fastEthernet0/7 - 10
+ description Visitor
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface range fastEthernet0/11 - 16
+ description Office
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+interface gigabitEthernet0/1
+ description Trunk to North-Core
+ switchport mode trunk
+end
+write memory
+```
