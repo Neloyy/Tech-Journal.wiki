@@ -6,6 +6,4 @@
 | 40 | Counseling | 150 | 10.20.6.0/24 | 255.255.255.0 | 10.20.6.1 - 10.20.6.254 | 10.20.6.1 | 10.20.6.11 - 10.20.6.254 |
 | 1 | Default (Services) | 150 | 10.20.7.0/24 | 255.255.255.0 | 10.20.7.1 - 10.20.7.254 | 10.20.7.1 | 10.20.7.51 - 10.20.7.254 |
 
-<img width="1657" height="832" alt="image" src="https://github.com/user-attachments/assets/93d4538a-7fb0-4365-a7b4-b1ee70079686" />
-
-
+<img width="1427" height="665" alt="image" src="https://github.com/user-attachments/assets/680be389-4e59-416a-9889-58ac87af6eb1" />
