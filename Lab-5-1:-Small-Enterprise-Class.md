@@ -205,3 +205,68 @@ interface vlan 40
 end
 write memory
 ```
+
+Trouble shooting:
+## Troubleshooting Log
+
+### 1. "Invalid Start IP address entered" when adding the Clinic DHCP pool
+**Symptom:** Adding the Clinic pool (start 10.20.0.11, mask 255.255.254.0, 500 users) on the DHCP server failed with "Invalid Start IP address entered."
+
+**Cause:** Packet Tracer does not allow DHCP pools to overlap. The default serverPool was still on its default settings (10.20.x.x with 512 users), which overlapped the Clinic range.
+
+**Fix:** Edited the serverPool first so it only covers VLAN 1, then clicked **Save**:
+- Gateway: 10.20.7.1
+- DNS: 10.20.7.3
+- Start IP: 10.20.7.51
+- Mask: 255.255.255.0
+- Max Users: 204
+
+Then re-entered the Clinic pool and clicked **Add**.
+
+---
+
+### 2. North-Clinic PC failed DHCP (APIPA address)
+**Symptom:** North-Clinic received 169.254.122.136 with "DHCP failed. APIPA is being used." The link between Hospital-Router and Data-Center-Core had an orange light on the router side that never turned green.
+
+**Troubleshooting:** Checked spanning tree on the router:
+```
+Hospital-Router> show spanning-tree vlan 1
+Interface        Role Sts Cost      Prio.Nbr Type
+Gi1/0/2          Root FWD 4         128.2    P2p
+Gi1/0/1          Desg FWD 4         128.1    P2p
+Gi1/0/3          Desg BKN*4         128.3    P2p *TYPE_Inc
+```
+Gi1/0/3 was in a broken (BKN) state with a type inconsistency flag. `show interfaces gigabitEthernet1/0/3 switchport` showed the router side was correctly set to static access, so the problem was on the other end of the link.
+
+**Cause:** Type inconsistency. The router's Gi1/0/3 was an access port, but Data-Center-Core's Gi0/1 was configured as a trunk. Spanning tree blocked the port because the two ends disagreed, so DHCP requests never reached the server.
+
+**Fix:** Set Data-Center-Core's Gi0/1 to access and restarted the port:
+```
+configure terminal
+interface gigabitEthernet0/1
+ switchport mode access
+ shutdown
+ no shutdown
+end
+write memory
+```
+
+**Verification:** `show spanning-tree vlan 1` showed Gi1/0/3 as **Desg FWD** with no flag, the link turned green, and North-Clinic received an address from the Clinic pool via DHCP.
+
+---
+
+### 3. Counseling PC failed DHCP while South PCs worked
+**Symptom:** The Counseling PC got an APIPA address, while PCs on South-Wing-Edge received DHCP addresses normally.
+
+**Cause:** The Counseling pool's start IP was typed as 10.20.5.11 instead of 10.20.6.11. 10.20.5.11 belongs to the Office subnet (10.20.4.0/23), so the server had no valid addresses for VLAN 40 (10.20.6.0/24).
+
+**Fix:** Corrected the Counseling pool's start IP to 10.20.6.11, clicked **Save**, then renewed the PC by switching it to Static and back to DHCP.
+
+**Verification:** The Counseling PC received a 10.20.6.x address with gateway 10.20.6.1.
+
+---
+
+### Other Notes
+- **Portfast warnings:** Enabling `spanning-tree portfast` on the edge access ports printed a warning for every port. This is expected. Portfast only applies to access ports, and these ports only connect to single PCs. The uplink (Gi0/1) does not have portfast, so there is no loop risk.
+- **Copied description:** South-Core's config was copied from North-Core, so the Gi0/2 description still said "North-Wing-Edge." Corrected it to "South-Wing-Edge."
+- **Spanning tree root:** `show spanning-tree vlan 1` showed the Hospital-Router is not the root bridge (the root is reached through Gi1/0/2 on the South side). This doesn't break anything here, but in a real deployment the core/distribution device should be root, set with `spanning-tree vlan 1,10,20,30,40 root primary`.
