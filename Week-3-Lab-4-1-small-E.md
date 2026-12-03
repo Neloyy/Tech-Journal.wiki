@@ -114,3 +114,27 @@ ip route 192.168.21.0 255.255.255.0 192.168.50.2
 end
 copy run start
 ```
+
+Switches:
+
+```
+enable
+conf t
+hostname SWITCH-NAME
+no ip domain-lookup
+vlan 100
+ name West-Clinic
+vlan 110
+ name West-Admin
+exit
+interface range fa0/1 - 12
+ switchport mode access
+ switchport access vlan 100
+interface range fa0/13 - 24
+ switchport mode access
+ switchport access vlan 110
+interface gi0/1
+ switchport mode trunk
+end
+copy run start
+```
