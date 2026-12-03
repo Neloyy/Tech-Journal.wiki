@@ -144,3 +144,4 @@ interface gi0/1
 end
 copy run start
 ```
+Had to do some trouble shooting, could only ping out of west and not east
