@@ -1,9 +1,6 @@
 Contents
 
-[Issue 1: DHCP Starvation (Address Pool Exhaustion)](https://github.com/Neloyy/Tech-Journal/wiki/Week-2-Lab-3-1#issue-1-dhcp-starvation-address-pool-exhaustion)
-[Issue 2: Rogue DHCP Servers (DHCP Spoofing)](https://github.com/Neloyy/Tech-Journal/wiki/Week-2-Lab-3-1#issue-2-rogue-dhcp-servers-dhcp-spoofing)
-[Issue 3: Malicious DHCP Options](https://github.com/Neloyy/Tech-Journal/wiki/Week-2-Lab-3-1#issue-3-malicious-dhcp-options)
-[References](https://github.com/Neloyy/Tech-Journal/wiki/Week-2-Lab-3-1#references)
+
 Issue 1: DHCP Starvation (Address Pool Exhaustion)
 
 Vulnerability and exploitation: 
