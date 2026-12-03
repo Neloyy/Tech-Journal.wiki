@@ -1,6 +1,3 @@
-Contents
-
-
 Issue 1: DHCP Starvation (Address Pool Exhaustion)
 
 Vulnerability and exploitation: 
