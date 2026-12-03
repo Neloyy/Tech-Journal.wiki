@@ -1,6 +1,8 @@
 
 ## Commands Used:
 
+
+West-MLS:
 ```
 enable
 conf t
@@ -35,4 +37,80 @@ ip route 192.168.21.0 255.255.255.0 192.168.50.2
 ip route 192.168.30.0 255.255.255.0 192.168.50.3
 ip route 192.168.31.0 255.255.255.0 192.168.50.3
 end
+```
+
+Central-MLS
+```
+enable
+conf t
+hostname Central-MLS
+no ip domain-lookup
+ip routing
+vlan 50
+ name Backbone
+vlan 200
+ name Central-Clinic
+vlan 210
+ name Central-Admin
+exit
+interface vlan 200
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+interface vlan 210
+ ip address 192.168.21.1 255.255.255.0
+ no shutdown
+interface vlan 50
+ ip address 192.168.50.2 255.255.255.0
+ no shutdown
+interface range gi1/0/1 - 2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface range gi1/0/23 - 24
+ switchport mode access
+ switchport access vlan 50
+exit
+ip route 192.168.10.0 255.255.255.0 192.168.50.1
+ip route 192.168.11.0 255.255.255.0 192.168.50.1
+ip route 192.168.30.0 255.255.255.0 192.168.50.3
+ip route 192.168.31.0 255.255.255.0 192.168.50.3
+end
+copy run start
+```
+East-MLS:
+
+```
+enable
+conf t
+hostname East-MLS
+no ip domain-lookup
+ip routing
+vlan 50
+ name Backbone
+vlan 300
+ name East-Clinic
+vlan 310
+ name East-Admin
+exit
+interface vlan 300
+ ip address 192.168.30.1 255.255.255.0
+ no shutdown
+interface vlan 310
+ ip address 192.168.31.1 255.255.255.0
+ no shutdown
+interface vlan 50
+ ip address 192.168.50.3 255.255.255.0
+ no shutdown
+interface range gi1/0/1 - 2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface gi1/0/24
+ switchport mode access
+ switchport access vlan 50
+exit
+ip route 192.168.10.0 255.255.255.0 192.168.50.1
+ip route 192.168.11.0 255.255.255.0 192.168.50.1
+ip route 192.168.20.0 255.255.255.0 192.168.50.2
+ip route 192.168.21.0 255.255.255.0 192.168.50.2
+end
+copy run start
 ```
