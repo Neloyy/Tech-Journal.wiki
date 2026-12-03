@@ -144,4 +144,4 @@ interface gi0/1
 end
 copy run start
 ```
-Had to do some trouble shooting, could only ping out of west and not east
+Had to do some trouble shooting, could only ping out of west and not east or central, had to update names of vlan and assigned number
