@@ -326,3 +326,41 @@ interface range FastEthernet0/17 - 20
 end
 write memory
 ```
+
+```
+enable
+configure terminal
+hostname ISP
+interface GigabitEthernet0/0
+ description To Main-Border G0/1
+ ip address 152.16.10.254 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/1
+ description To South
+ ip address 212.232.16.254 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/2
+ description To North
+ ip address 89.25.202.254 255.255.255.0
+ no shutdown
+end
+write memory
+```
+
+```
+enable
+configure terminal
+hostname Main-Border
+interface GigabitEthernet0/0
+ description Backbone VLAN 99 via Main-Core Fa0/1
+ ip address 172.16.10.254 255.255.255.0
+ no shutdown
+interface GigabitEthernet0/1
+ description To ISP G0/0
+ ip address 152.16.10.1 255.255.255.0
+ no shutdown
+exit
+ip route 0.0.0.0 0.0.0.0 152.16.10.254
+end
+write memory
+```
