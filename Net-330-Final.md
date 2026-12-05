@@ -59,3 +59,70 @@ interface range FastEthernet0/2 - 4
 end
 write memory
 ```
+```
+enable
+configure terminal
+hostname Main-Central-DSW
+ip routing
+vtp mode transparent
+vlan 10
+ name Clinic
+vlan 20
+ name Guest
+vlan 30
+ name BuildingControl
+vlan 60
+ name Production
+vlan 70
+ name Development
+vlan 80
+ name HealthRecords
+vlan 99
+ name Backbone
+exit
+interface FastEthernet0/1
+ description Trunk to Main-Core Fa0/3
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,99
+interface FastEthernet0/2
+ description Trunk to Main-Central-Edge Fa0/1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+interface FastEthernet0/3
+ description Trunk to Main-DC-Edge Fa0/1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 60,70,80
+interface Vlan10
+ description Clinic gateway
+ ip address 172.16.0.1 255.255.252.0
+ no shutdown
+interface Vlan20
+ description Guest gateway
+ ip address 172.16.4.1 255.255.252.0
+ no shutdown
+interface Vlan30
+ description Building Control gateway
+ ip address 172.16.8.1 255.255.254.0
+ no shutdown
+interface Vlan60
+ description Production gateway
+ ip address 172.16.13.1 255.255.255.0
+ no shutdown
+interface Vlan70
+ description Development gateway
+ ip address 172.16.14.1 255.255.255.0
+ no shutdown
+interface Vlan80
+ description Health Records gateway
+ ip address 172.16.15.1 255.255.255.0
+ no shutdown
+interface Vlan99
+ description Backbone
+ ip address 172.16.10.1 255.255.255.0
+ no shutdown
+end
+write memory
+```
