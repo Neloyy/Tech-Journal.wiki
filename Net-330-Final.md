@@ -126,3 +126,203 @@ interface Vlan99
 end
 write memory
 ```
+```
+enable
+configure terminal
+hostname Main-East-DSW
+ip routing
+vtp mode transparent
+vlan 10
+ name Clinic
+vlan 20
+ name Guest
+vlan 30
+ name BuildingControl
+vlan 40
+ name Psych
+vlan 99
+ name Backbone
+exit
+interface FastEthernet0/1
+ description Trunk to Main-Core Fa0/4
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,99
+interface FastEthernet0/2
+ description Trunk to Main-East-Edge Fa0/1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40
+interface Vlan40
+ description Psych gateway
+ ip address 172.16.11.1 255.255.255.0
+ no shutdown
+interface Vlan99
+ description Backbone
+ ip address 172.16.10.2 255.255.255.0
+ no shutdown
+end
+write memory
+```
+West same as east with some name changes.
+
+Main Edges:
+
+```
+enable
+configure terminal
+hostname Main-West-Edge
+vtp mode transparent
+vlan 10
+ name Clinic
+vlan 20
+ name Guest
+vlan 30
+ name BuildingControl
+vlan 50
+ name Counseling
+exit
+interface FastEthernet0/1
+ description Trunk to Main-West-DSW Fa0/2
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,50
+interface FastEthernet0/2
+ description Counseling West PC
+ switchport mode access
+ switchport access vlan 50
+ spanning-tree portfast
+interface range FastEthernet0/3 - 8
+ description Clinic
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface range FastEthernet0/9 - 12
+ description Guest
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface range FastEthernet0/13 - 16
+ description Building Control
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+interface range FastEthernet0/17 - 20
+ description Counseling
+ switchport mode access
+ switchport access vlan 50
+ spanning-tree portfast
+end
+write memory
+```
+
+```
+enable
+configure terminal
+hostname Main-Central-Edge
+vtp mode transparent
+vlan 10
+ name Clinic
+vlan 20
+ name Guest
+vlan 30
+ name BuildingControl
+exit
+interface FastEthernet0/1
+ description Trunk to Main-Central-DSW Fa0/2
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+interface range FastEthernet0/2 - 8
+ description Clinic
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface range FastEthernet0/9 - 12
+ description Guest
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface range FastEthernet0/13 - 16
+ description Building Control
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+end
+write memory
+``
+
+```
+enable
+configure terminal
+hostname Main-DC-Edge
+vtp mode transparent
+vlan 60
+ name Production
+vlan 70
+ name Development
+vlan 80
+ name HealthRecords
+exit
+interface FastEthernet0/1
+ description Trunk to Main-Central-DSW Fa0/3
+ switchport mode trunk
+ switchport trunk allowed vlan 60,70,80
+interface range FastEthernet0/2 - 8
+ description Production servers
+ switchport mode access
+ switchport access vlan 60
+ spanning-tree portfast
+interface range FastEthernet0/9 - 12
+ description Development servers
+ switchport mode access
+ switchport access vlan 70
+ spanning-tree portfast
+interface range FastEthernet0/13 - 16
+ description Health Record servers
+ switchport mode access
+ switchport access vlan 80
+ spanning-tree portfast
+end
+write memory
+```
+
+```
+enable
+configure terminal
+hostname Main-East-Edge
+vtp mode transparent
+vlan 10
+ name Clinic
+vlan 20
+ name Guest
+vlan 30
+ name BuildingControl
+vlan 40
+ name Psych
+exit
+interface FastEthernet0/1
+ description Trunk to Main-East-DSW Fa0/2
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40
+interface range FastEthernet0/2 - 8
+ description Psych
+ switchport mode access
+ switchport access vlan 40
+ spanning-tree portfast
+interface range FastEthernet0/9 - 12
+ description Clinic
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+interface range FastEthernet0/13 - 16
+ description Guest
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+interface range FastEthernet0/17 - 20
+ description Building Control
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+end
+write memory
+```
