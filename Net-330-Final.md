@@ -29,3 +29,33 @@
 | 210 | North-Clinic | 172.16.20.0 | 255.255.255.0 | 172.16.20.1 |
 | 220 | North-Guest | 172.16.21.0 | 255.255.255.0 | 172.16.21.1 |
 | 230 | North-BuildingControl | 172.16.22.0 | 255.255.255.0 | 172.16.22.1 |
+
+
+## Commands Used:
+
+```
+enable
+configure terminal
+hostname Main-Core
+vtp mode transparent
+vlan 10
+ name Clinic
+vlan 20
+ name Guest
+vlan 30
+ name BuildingControl
+vlan 99
+ name Backbone
+exit
+interface FastEthernet0/1
+ description To Main-Border G0/0
+ switchport mode access
+ switchport access vlan 99
+ spanning-tree portfast
+interface range FastEthernet0/2 - 4
+ description Trunks to West, Central, East DSWs
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,99
+end
+write memory
+```
