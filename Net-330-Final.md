@@ -248,7 +248,7 @@ interface range FastEthernet0/13 - 16
  spanning-tree portfast
 end
 write memory
-``
+```
 
 ```
 enable
